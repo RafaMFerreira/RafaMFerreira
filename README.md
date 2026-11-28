@@ -11,9 +11,11 @@
 ## 🎓 Formação
 
 **Licenciatura em Ciência de Dados** — Universidade do Minho · *set 2023 – presente*
+
 Matemática, estatística e informática, com machine learning, otimização, inteligência artificial, data mining em larga escala, suporte à decisão, ética, governação e segurança de dados.
 
 **Dados e Decisões Empresariais** — Plataforma NAU · *set 2025*
+
 CRISP-DM, métricas e KPIs, arquitetura de dados, análise descritiva, preditiva e prescritiva, data storytelling.
 
 ---
