@@ -3,8 +3,7 @@
 **Estudante de Ciência de Dados na Universidade do Minho**, com interesse em análise de dados, machine learning, estatística, bases de dados e sistemas distribuídos.
 
 📍 Guimarães, Portugal · 📧 [05rafaelmf@gmail.com](mailto:05rafaelmf@gmail.com)
-<!-- Substitui o link abaixo pelo URL do teu perfil de LinkedIn e apaga esta linha -->
-· 💼 [LinkedIn](https://www.linkedin.com/)
+· 💼 [LinkedIn](https://www.linkedin.com/in/rafael-ferreira-408567290/)
 
 ---
 
