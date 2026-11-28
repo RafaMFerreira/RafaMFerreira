@@ -1,4 +1,4 @@
-# Olá, sou o Rafael Ferreira 👋
+# Rafael Machado Ferreira 
 
 **Estudante de Ciência de Dados na Universidade do Minho**, com interesse em análise de dados, machine learning, estatística, bases de dados e sistemas distribuídos.
 
